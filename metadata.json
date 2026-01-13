@@ -1,0 +1,7 @@
+{
+  "name": "AngolaJobLink",
+  "description": "A specialized SaaS platform for Angolan professionals seeking international careers, offering AI-powered CV optimization, visa guidance, and global job tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
